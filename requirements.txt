@@ -1,0 +1,7 @@
+fastapi==0.115.0
+uvicorn==0.30.1
+pydantic==2.9.2
+langchain==0.2.14
+google-generativeai==0.7.2
+python-dotenv==1.0.1
+typing_extensions>=4.12.2
